@@ -3,17 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>APP ESTOQUE v1.3 — EMBUTIDOS</title>
+<title>📦 ESTOQUE EMBUTIDOS — APP v1.4</title>
 <style>
   :root{ --fundo:#f4f4f2; --cartao:#fff; --tinta:#1a1a1a; --cinza:#666;
          --borda:#d8d8d8; --acento:#1F4E79; }
   *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
   body{margin:0; font-family:Calibri, Arial, sans-serif; background:var(--fundo);
        color:var(--tinta); font-size:16px;}
-  header{position:sticky; top:0; z-index:9; background:#000; color:#fff;
-         padding:10px 12px;}
-  header h1{margin:0; font-size:17px;}
-  header .sub{font-size:12px; color:#bbb; margin-top:2px;}
+  header{position:sticky; top:0; z-index:9; background:#8B1A1A; color:#fff;
+         padding:10px 12px; border-bottom:4px solid #000;}
+  header h1{margin:0; font-size:22px; letter-spacing:.5px;}
+  header h1 .v{font-size:12px; font-weight:normal; opacity:.75; margin-left:6px;}
+  header .sub{font-size:12px; color:#ffd6d6; margin-top:2px;}
+  #nomeArq{font-size:13px; color:#333; align-self:flex-end; padding-bottom:6px;}
+  #nomeArq b{background:#8B1A1A; color:#fff; padding:2px 7px; border-radius:5px;}
   .barra{display:flex; flex-wrap:wrap; gap:8px; padding:10px 12px;
          background:#fff; border-bottom:1px solid var(--borda);
          position:sticky; top:57px; z-index:8; align-items:center;}
@@ -64,8 +67,8 @@
 </div>
 
 <header>
-  <h1>APP ESTOQUE <span style="color:#8fc1ff">v1.3</span></h1>
-  <div class="sub">Digitação de estoque · EMBUTIDOS · piloto (impressão oficial continua no Excel)</div>
+  <h1>📦 ESTOQUE EMBUTIDOS<span class="v">APP v1.4</span></h1>
+  <div class="sub">Linguiça · calabresa · mortadela · presunto · salsicha · bacon</div>
 </header>
 
 <div class="barra">
@@ -77,6 +80,7 @@
   </select></label>
   <label>Semana (automática)<br><input id="semana" maxlength="4" readonly tabindex="-1"
     title="Preenchida sozinha com a data de hoje" style="background:#eee; color:#444; font-weight:bold; cursor:not-allowed"></label>
+  <span id="nomeArq"></span>
   <button class="btn-s" onclick="carregarModelo()">📂 Modelo da semana (JSON)</button>
   <button class="btn-s" onclick="document.getElementById('abrirJson').click()">📂 Abrir meu JSON</button>
   <button class="btn-s" onclick="limparTudo()">🧹 Limpar</button>
@@ -95,13 +99,18 @@
 </div>
 
 <script>
-const VERSAO_APP = "v1.3";
-const CATEGORIA = "EMBUTIDOS";
-// Fotografia do MODELO oficial EMB (8 secoes/60 itens) de 16/11.
+const VERSAO_APP = "v1.4";
+const CATEGORIA = "EMBUTIDOS";            // v1.4: 2 apps (EMBUTIDOS / MUSSARELA)
+const SIGLA_CAT = "EMB";
+const KEY_RASC = "app-estoque-rascunho", KEY_ULT = "app-estoque-ultimo-envio";
+// nome do arquivo = padrao das planilhas: "CN EMB 0212"
+const SIGLA_LOJA = {"MATRIZ":"MT","PRAÇA":"PC","CAETANO":"CT","S JUDAS":"SJ",
+  "C NOVA":"CN","V MARTINS":"VM","C NOVA II":"CN²","CAMPAL":"CP","L STARRET":"LS"};
+// Lista de produtos do MODELO oficial EMB (8 secoes/61 itens) de 02/12.
 // Se o cadastro-mestre mudar, carregue o MODELO_APP.json da semana.
-const MODELO_EMBUTIDO = [{"grupo": "LINGUIÇA", "itens": ["LINGUIÇA AURORA", "LINGUIÇA FRIELLA", "LINGUIÇA NUTRIBEN", "LINGUIÇA PERDIGÃO NA BRASA", "LINGUIÇA REZENDE", "LINGUIÇA SADIA", "LINGUIÇA SADIA SUINA CHURRASCO", "LINGUIÇA SEARA", "LINGUIÇA SEARA SUINA/CHURRASCO"]}, {"grupo": "CALABRESA", "itens": ["LING CALABRESA AURORA", "LING CALABRESA DONALLI", "LING CALABRESA FRIELA", "LING CALABRESA PERDIGÃO", "LING CALABRESA SADIA", "LING CALABRESA SEARA"]}, {"grupo": "MORTADELA", "itens": ["MORT AURORA", "MORT AURORELLA", "MORT DOM MATEO", "MORT MARBA TRAD", "MORT PERDIGÃO OURO", "MORT PERDIGÃO TRAD", "MORT REZENDE TRAD", "MORT SADIA DEF", "MORT SEARA DEF", "MORT SEARA TRAD"]}, {"grupo": "PRESUNTO", "itens": ["PRESUNTO AURORA", "PRESUNTO PERDIGÃO", "PRESUNTO REZENDE", "PRESUNTO SADIA", "PRESUNTO SEARA"]}, {"grupo": "APRESUNTADO", "itens": ["APRESUNTADO AURORA", "APRESUNTADO PERDIGÃO", "APRESUNTADO REZENDE", "APRESUNTADO SADIA", "APRESUNTADO SEARA"]}, {"grupo": "SALSICHA", "itens": ["SALSICHA AURORA", "SALSICHA DONALI", "SALSICHA NOBRE", "SALSICHA PERDIGAO", "SALSICHA REZENDE", "SALSICHA SADIA", "SALSICHA SEARA", "SALSICHA SEARA S/ CORANTE"]}, {"grupo": "BACON", "itens": ["BACON AURORA", "BACON FRICASA", "BACON PERDIGAO", "BACON QUALIVIP", "BACON SADIA", "BACON SEARA"]}, {"grupo": "EMBUTIDOS", "itens": ["LOMBO DEF AURORA", "PEITO PERU SADIA", "ROSBIFE", "SALAME AURORA", "SALAME AURORA FINO", "SALAME NOBRE", "SALAME PERDIGÃO", "SALAME SADIA ITALIANO", "PEITO DE FRANGO SADIA", "QUEIJO PARMESSAO RALADO PCT 1KG", "QUEIJO PROVOLONE P/FATIAR"]}];
+const MODELO_EMBUTIDO = [{"grupo": "LINGUIÇA", "itens": ["LINGUIÇA AURORA", "LINGUIÇA FRIELLA", "LINGUIÇA NUTRIBEN", "LINGUIÇA PERDIGÃO NA BRASA", "LINGUIÇA REZENDE", "LINGUIÇA SADIA", "LINGUIÇA SADIA SUINA CHURRASCO", "LINGUIÇA SEARA", "LINGUIÇA SEARA PERNIL", "LINGUIÇA SEARA SUINA/CHURRASCO"]}, {"grupo": "CALABRESA", "itens": ["LING CALABRESA AURORA", "LING CALABRESA DONALLI", "LING CALABRESA FRIELA", "LING CALABRESA PERDIGÃO", "LING CALABRESA SADIA", "LING CALABRESA SEARA"]}, {"grupo": "MORTADELA", "itens": ["MORT AURORA", "MORT AURORELLA", "MORT DOM MATEO", "MORT MARBA TRAD", "MORT PERDIGÃO OURO", "MORT PERDIGÃO TRAD", "MORT REZENDE TRAD", "MORT SADIA DEF", "MORT SEARA DEF", "MORT SEARA TRAD"]}, {"grupo": "PRESUNTO", "itens": ["PRESUNTO AURORA", "PRESUNTO PERDIGÃO", "PRESUNTO REZENDE", "PRESUNTO SADIA", "PRESUNTO SEARA"]}, {"grupo": "APRESUNTADO", "itens": ["APRESUNTADO AURORA", "APRESUNTADO PERDIGÃO", "APRESUNTADO REZENDE", "APRESUNTADO SADIA", "APRESUNTADO SEARA"]}, {"grupo": "SALSICHA", "itens": ["SALSICHA AURORA", "SALSICHA DONALI", "SALSICHA NOBRE", "SALSICHA PERDIGAO", "SALSICHA REZENDE", "SALSICHA SADIA", "SALSICHA SEARA", "SALSICHA SEARA S/ CORANTE"]}, {"grupo": "BACON", "itens": ["BACON AURORA", "BACON FRICASA", "BACON PERDIGAO", "BACON QUALIVIP", "BACON SADIA", "BACON SEARA"]}, {"grupo": "EMBUTIDOS", "itens": ["LOMBO DEF AURORA", "PEITO PERU SADIA", "ROSBIFE", "SALAME AURORA", "SALAME AURORA FINO", "SALAME NOBRE", "SALAME PERDIGÃO", "SALAME SADIA ITALIANO", "PEITO DE FRANGO SADIA", "QUEIJO PARMESSAO RALADO PCT 1KG", "QUEIJO PROVOLONE P/FATIAR"]}];
 let secoes = MODELO_EMBUTIDO;
-let origemModelo = "cadastro de 16/11";
+let origemModelo = "cadastro de 02/12";
 
 // ---------- utilidades ----------
 const $ = s => document.querySelector(s);
@@ -246,11 +255,11 @@ function atualizaContador(){
 // ---------- rascunho automatico (navegador; o oficial e o JSON) ----------
 function rascunho(){
   const dados = coletar();
-  localStorage.setItem("app-estoque-rascunho", JSON.stringify(dados));
+  localStorage.setItem(KEY_RASC, JSON.stringify(dados));
   atualizaContador();
 }
 function restaurar(){
-  const r = localStorage.getItem("app-estoque-rascunho");
+  const r = localStorage.getItem(KEY_RASC);
   if(!r) return;
   try{
     const d = JSON.parse(r);
@@ -309,8 +318,13 @@ function validar(){
   if(!dados.itens.length){ alert("Nada digitado ainda — não vou salvar vazio."); return null; }
   return dados;
 }
-const nomeBase = d => "ESTOQUE_" + d.loja.normalize("NFD")
-  .replace(/[\u0300-\u036f]/g,"").replace(/\s+/g,"_") + "_" + d.semana;
+const nomeBase = d => (SIGLA_LOJA[d.loja] || d.loja.normalize("NFD")
+  .replace(/[\u0300-\u036f]/g,"")) + " " + SIGLA_CAT + " " + d.semana;
+function mostrarNomeArq(){
+  const lj = $("#loja").value;
+  $("#nomeArq").innerHTML = lj ? "Seu arquivo: <b>" +
+    nomeBase({loja:lj, semana:$("#semana").value.trim()}) + "</b>" : "";
+}
 // ENVIAR: no celular abre o compartilhar (WhatsApp). Android so compartilha
 // .txt (json e bloqueado pelo Chrome) — o consolidador le os dois.
 async function enviar(){
@@ -326,20 +340,20 @@ async function enviar(){
 // v1.2: depois de ENVIAR, limpa os campos para a proxima digitacao.
 // Guarda uma copia do ultimo envio no aparelho (botao "Recuperar").
 function limparAposEnvio(dados){
-  localStorage.setItem("app-estoque-ultimo-envio", JSON.stringify(dados));
-  localStorage.removeItem("app-estoque-rascunho");
+  localStorage.setItem(KEY_ULT, JSON.stringify(dados));
+  localStorage.removeItem(KEY_RASC);
   document.querySelectorAll(".lote").forEach(l=>l.remove());
   atualizaContador(); mostrarRecuperar();
   window.scrollTo(0,0);
-  alert("✅ Enviado! Os campos foram limpos para uma nova digitação.\n\n" +
+  alert("✅ Enviado: " + nomeBase(dados) + "\nOs campos foram limpos para uma nova digitação.\n\n" +
         "Se o envio não chegou, toque em ↩ Recuperar último envio.");
 }
 function mostrarRecuperar(){
   $("#btnRecuperar").style.display =
-    localStorage.getItem("app-estoque-ultimo-envio") ? "" : "none";
+    localStorage.getItem(KEY_ULT) ? "" : "none";
 }
 function recuperarUltimoEnvio(){
-  const r = localStorage.getItem("app-estoque-ultimo-envio"); if(!r) return;
+  const r = localStorage.getItem(KEY_ULT); if(!r) return;
   if(document.querySelectorAll(".lote .q").length &&
      !confirm("Isso troca o que está digitado agora pelo último envio. Continuar?")) return;
   try{
@@ -363,7 +377,7 @@ async function salvar(dadosProntos, veioDoEnviar){
   const dados = dadosProntos || validar(); if(!dados) return false;
   const nome = nomeBase(dados) + ".json", texto = JSON.stringify(dados, null, 1);
   const dica = "Agora anexe este arquivo no WhatsApp (📎 → Documento) ou " +
-               "WhatsApp Web e envie para o escritório. Ele vai na pasta da semana (ex.: 1611\\EMB).";
+               "WhatsApp Web e envie para o escritório. Ele vai na pasta " + SIGLA_CAT + " da semana.";
   if(window.showSaveFilePicker){                     // computador: grava direto na pasta
     try{
       const h = await showSaveFilePicker({suggestedName:nome,
@@ -385,6 +399,8 @@ function abrirJson(ev){
   r.onload = ()=>{ try{
       const d = JSON.parse(r.result);
       if(d.app!=="app-estoque"){ alert("Este arquivo não é do APP ESTOQUE."); return; }
+      if(d.categoria && d.categoria !== CATEGORIA){
+        alert("Este arquivo é de " + d.categoria + ". Abra no app de " + d.categoria + "."); return; }
       if(d.loja) $("#loja").value = d.loja;
       (d.itens||[]).forEach(it=>{
         const si = secoes.findIndex(s=>s.grupo===it.grupo);
@@ -405,6 +421,8 @@ function lerModelo(ev){
   r.onload = ()=>{ try{
       const d = JSON.parse(r.result);
       if(!d.secoes || !Array.isArray(d.secoes)){ throw 0; }
+      if(d.categoria && d.categoria !== CATEGORIA){
+        alert("Esta lista é de " + d.categoria + ", não de " + CATEGORIA + "."); return; }
       secoes = d.secoes; origemModelo = "arquivo " + f.name;
       montar(); restaurar();
       alert("Modelo carregado: "+f.name);
@@ -414,7 +432,7 @@ function lerModelo(ev){
 }
 function limparTudo(){
   if(!confirm("Apagar TUDO o que foi digitado (e o rascunho salvo)?")) return;
-  localStorage.removeItem("app-estoque-rascunho");
+  localStorage.removeItem(KEY_RASC);
   document.querySelectorAll(".lote").forEach(l=>l.remove());
   atualizaContador();
 }
@@ -425,14 +443,20 @@ function limparTudo(){
   mostrarRecuperar();
   const lj = localStorage.getItem("app-estoque-loja");
   if(lj) $("#loja").value = lj;
-  $("#loja").addEventListener("change", ()=>
-    localStorage.setItem("app-estoque-loja", $("#loja").value));
+  $("#loja").addEventListener("change", ()=>{
+    localStorage.setItem("app-estoque-loja", $("#loja").value); mostrarNomeArq(); });
+  mostrarNomeArq();
+  // barra fica logo abaixo do cabecalho colorido (altura muda no celular)
+  const cola = ()=>{ document.querySelector(".barra").style.top =
+    document.querySelector("header").offsetHeight + "px"; };
+  cola(); window.addEventListener("resize", cola);
   montar(); restaurar();
   // no site (GitHub): se o escritorio publicou um MODELO_APP.json mais novo, usa ele
   if(location.protocol.startsWith("http")){
     fetch("MODELO_APP.json?v=" + Date.now(), {cache:"no-store"})
       .then(r => r.ok ? r.json() : null)
-      .then(d => { if(d && Array.isArray(d.secoes) && d.secoes.length){
+      .then(d => { if(d && Array.isArray(d.secoes) && d.secoes.length &&
+                     (!d.categoria || d.categoria === CATEGORIA)){
           const ex = String(d.exportado_em||"").match(/^(\d{4})-(\d{2})-(\d{2})/);
           secoes = d.secoes; origemModelo = "atualizada pelo escritório" +
             (ex ? " em " + ex[3] + "/" + ex[2] : "");
@@ -441,5 +465,5 @@ function limparTudo(){
   }
 })();
 </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a60a2c371f59c6c1',t:'MTc5NTcwOTUyNQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a60a2c371f59c6c1',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</body>
 </html>
