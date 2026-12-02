@@ -1,611 +1,591 @@
 {
  "app": "modelo-tabloide",
- "titulo": "OFERTA 16 A 22 NOVEMBRO",
- "semana": "1611",
- "exportado_em": "2026-11-20T17:26:58",
+ "titulo": "OFERTAS 30 NOVEMBRO A 6 DEZEMBRO",
+ "semana": "",
+ "exportado_em": "2026-11-28T11:29:08",
  "secoes": [
   {
-   "rotulo": "OFERTA 16 A 22 NOVEMBRO",
+   "rotulo": "OFERTAS 30 NOVEMBRO A 6 DEZEMBRO",
    "itens": [
     {
-     "produto": "ACUCAR CRISTAL 5KG SANTA ISABEL",
-     "preco": "R$ 15,20"
+     "produto": "ABS SYM TOTAL PROTECT SUAVE C/ABAS C/8 ROXO",
+     "preco": "R$ 2,69"
     },
     {
-     "produto": "AMACIANTE ROUPA YPE 2L FRAGRANCIAS",
-     "preco": "R$ 8,59"
+     "produto": "AÇÚCAR CRISTAL SANTA ISABEL 5KG",
+     "preco": "R$ 15,39"
     },
     {
-     "produto": "AREIA SANITARIA P GATOS MIMO CAT 4KG TRADICIONAL",
-     "preco": "R$ 6,99"
+     "produto": "ACUCAR REFINADO CARAVELAS 1KG",
+     "preco": "R$ 3,49"
     },
     {
-     "produto": "ARROZ SABOROSO 5KG BRANCO",
-     "preco": "R$ 21,00"
+     "produto": "AGUA SANITARIA TRIEX 2L",
+     "preco": "R$ 3,79"
     },
     {
-     "produto": "BEBIDA COQUETEL CANTINHO DO VALE 2L",
-     "preco": "R$ 9,59"
+     "produto": "AGUARDENTE VELHO BARREIRO 910ML",
+     "preco": "R$ 13,90"
     },
     {
-     "produto": "BISCOITO DALLAS 345G LAMINADOS",
-     "preco": "R$ 4,19"
+     "produto": "AMACIANTE ROUPA YPE CONC ALQUIMIA 500ML FRAGRANCIAS",
+     "preco": "R$ 8,29"
     },
     {
-     "produto": "BISCOITO PRODASA 400G COQUINHO",
-     "preco": "R$ 4,39"
-    },
-    {
-     "produto": "CAFÉ CAICARA 500 G",
-     "preco": "R$ 17,99"
-    },
-    {
-     "produto": "CREME DENTAL CLOSEUP 70G TRIPLE FRAGRANCIAS",
-     "preco": "R$ 2,99"
-    },
-    {
-     "produto": "DESODORANTE AERO REXONA 150ML FRAGRANCIAS",
-     "preco": "R$ 13,59"
-    },
-    {
-     "produto": "EXTRATO TOMATE FUGINI SACHE 300G",
-     "preco": "R$ 2,59"
-    },
-    {
-     "produto": "FARINHA DE MANDIOCA PLAZA 1KG GROSSA",
-     "preco": "R$ 6,29"
-    },
-    {
-     "produto": "FARINHA DE TRIGO FARINA 1KG TRADICIONAL",
-     "preco": "R$ 3,10"
-    },
-    {
-     "produto": "FEIJÃO CARIOCA DAKI 1KG",
-     "preco": "R$ 7,99"
-    },
-    {
-     "produto": "FILTRO DE PAPEL BRIGITTA 103 C/30",
-     "preco": "R$ 3,59"
-    },
-    {
-     "produto": "LEITE CONDENSADO MARAJOARA 395G TP",
-     "preco": "R$ 5,69"
-    },
-    {
-     "produto": "LEITE FERMENTADO CHAMYTO 450G",
-     "preco": "R$ 5,99"
-    },
-    {
-     "produto": "MACARRAO DALLAS GREEN 500G EXCETO NINHO",
-     "preco": "R$ 2,99"
-    },
-    {
-     "produto": "MACARRAO RENATA 85G EXPRESS SABORES",
-     "preco": "R$ 1,59"
-    },
-    {
-     "produto": "MAIONESE SAUDE 500G",
-     "preco": "R$ 3,99"
-    },
-    {
-     "produto": "MILHO VERDE PREDILECTA 170G",
-     "preco": "R$ 2,89"
-    },
-    {
-     "produto": "OLEO DE SOJA COAMO PET 900ML",
-     "preco": "R$ 7,39"
-    },
-    {
-     "produto": "OLEO MISTO ESSENCIA PORTUGUESA VD 500ML",
-     "preco": "R$ 8,49"
-    },
-    {
-     "produto": "PANELA DE PRESSAO PANELUX 4,5L",
-     "preco": "R$ 56,90"
-    },
-    {
-     "produto": "PAPEL HIGIENICO FOFINHO FOLHA DUPLA NEUTRO 30M LV12 PG11",
-     "preco": "R$ 18,79"
-    },
-    {
-     "produto": "PAPEL TOALHA KITCHEN ULTRA C/2",
-     "preco": "R$ 4,99"
-    },
-    {
-     "produto": "SABONETE ALBANY SUAVE 85G FRAGRANCIAS",
-     "preco": "R$ 1,49"
-    },
-    {
-     "produto": "SUCO EM PO BRASSUK 20G SABORES",
-     "preco": "R$ 0,79"
-    },
-    {
-     "produto": "SUCO MAGUARY 1,35L UVA C/ MACA",
-     "preco": "R$ 10,99"
-    }
-   ]
-  },
-  {
-   "rotulo": "SEGUNDA 16/11",
-   "itens": [
-    {
-     "produto": "ACHOCOLATADO EM PO TODDY 200G",
-     "preco": "R$ 5,99"
-    },
-    {
-     "produto": "BEBIDA LACTEA ITALAC WHEY ZERO LACTOSE 250ML SABORES",
-     "preco": "R$ 5,40"
-    },
-    {
-     "produto": "BEBIDA LACTEA MARAJOARA CHOCOTYNHO 150ML CHOCOLATE",
-     "preco": "R$ 0,89"
+     "produto": "ARROZ DANATA 5KG BRANCO",
+     "preco": "R$ 21,90"
     },
     {
      "produto": "BISCOITO BONO 90G SABORES",
      "preco": "R$ 2,19"
     },
     {
-     "produto": "BISCOITO CLUB SOCIAL 144G SABORES",
-     "preco": "R$ 4,99"
+     "produto": "BISCOITO COOKIES NESTLE 60G SABORES",
+     "preco": "R$ 2,49"
     },
     {
-     "produto": "BISCOITO RECHEADO PASSATEMPO 130G CHOCOLATE",
+     "produto": "BISCOITO DALLAS 345G LAMINADAS SABORES",
+     "preco": "R$ 3,99"
+    },
+    {
+     "produto": "BISCOITO PASSATEMPO REC 130G",
      "preco": "R$ 1,99"
     },
     {
-     "produto": "BISCOITO TRIUNFO 164G AGUA E SAL/CREAN CRACKERS",
-     "preco": "R$ 2,39"
+     "produto": "BISCOITO RECHEADO DALLAS PANTANITOS 130G CHOCOLATE/COCO",
+     "preco": "R$ 2,10"
     },
     {
-     "produto": "BISCOITO TUCS 100G SABORES",
-     "preco": "R$ 1,89"
+     "produto": "CAFÉ ITUANO 500G",
+     "preco": "R$ 17,99"
     },
     {
-     "produto": "CAFE MELITTA 500G TRADICIONAL/ EXTRA FORTE",
-     "preco": "R$ 22,99"
+     "produto": "CHA MATTE LEAO 250G ORIGINAL",
+     "preco": "R$ 6,29"
     },
     {
-     "produto": "CEREAL SUCRILHOS KELLOGGS LV240G PG200G ORIGINAL",
-     "preco": "R$ 7,59"
+     "produto": "COCO RALADO DUCOCO 100G UMIDO E ADOCADO",
+     "preco": "R$ 3,89"
     },
     {
-     "produto": "CREME DE AVELA NUTELLA 350G",
-     "preco": "R$ 26,99"
+     "produto": "CREME DE AVELA DA TERRINHA 140G",
+     "preco": "R$ 9,49"
     },
     {
-     "produto": "DANONE YOPRO PROTEIN 250ML SABORES",
-     "preco": "R$ 6,69"
+     "produto": "FARINHA DE TRIGO TRES COROAS 1KG",
+     "preco": "R$ 2,89"
     },
     {
-     "produto": "ITAMARATY WAFER LOOK STICK 55G SABORES",
-     "preco": "R$ 3,29"
-    },
-    {
-     "produto": "LEITE UHT 1L",
-     "preco": "R$ 4,49"
-    },
-    {
-     "produto": "MARGARINA QUALY 500G C/SAL",
+     "produto": "FEIJÃO CARIOCA DAKI 1KG",
      "preco": "R$ 7,99"
     },
     {
-     "produto": "MUÇARELA PEÇA / PEDAÇO KG",
-     "preco": "R$ 36,79"
+     "produto": "FIGO EM CALDA SCHRAMM 850G",
+     "preco": "R$ 14,90"
     },
     {
-     "produto": "PANETTONE DI SANTO 400G FRUTAS CRISTALIZADAS",
+     "produto": "FRALDA MILI JUMBINHO TAMANHOS",
+     "preco": "R$ 19,90"
+    },
+    {
+     "produto": "GELATINA DR OETKER 20G SABORES",
+     "preco": "R$ 1,69"
+    },
+    {
+     "produto": "LEITE CONDENSADO MARAJOARA 395G TP",
+     "preco": "R$ 5,49"
+    },
+    {
+     "produto": "LEITE DE COCO SOCOCO 200ML TRADICIONAL",
+     "preco": "R$ 5,89"
+    },
+    {
+     "produto": "MACARRÃO GALO 500G EXCETO NINHO/ALETRIA/GRAVATA/RIGATONE",
+     "preco": "R$ 3,39"
+    },
+    {
+     "produto": "MAIONESE PRIMOR 500G",
+     "preco": "R$ 5,19"
+    },
+    {
+     "produto": "MILHO VERDE QUERO 170G LATA",
+     "preco": "R$ 2,89"
+    },
+    {
+     "produto": "MISTURA PARA BOLO RENATA 400G SABORES (EXCETO CHOC/ BRIGADEIRO)",
+     "preco": "R$ 4,79"
+    },
+    {
+     "produto": "OLEO DE SOJA COAMO PET 900ML",
+     "preco": "R$ 7,29"
+    },
+    {
+     "produto": "PAPEL TOALHA BIANCO MILI C/2",
+     "preco": "R$ 3,49"
+    },
+    {
+     "produto": "PESSEGO EM CALDA SCHRAMM 450G METADE",
+     "preco": "R$ 10,90"
+    },
+    {
+     "produto": "SABONETE LUX BOTANICALS 85G FRAGRANCIAS",
+     "preco": "R$ 2,09"
+    },
+    {
+     "produto": "SALSICHA PERDIGAO QUILO",
+     "preco": "R$ 7,99"
+    },
+    {
+     "produto": "SUCO PO TANG 18G SABORES",
+     "preco": "R$ 1,09"
+    },
+    {
+     "produto": "TOALHAS UMEDECIDAS C/ TAMPA MEU NENE C/140",
+     "preco": "R$ 7,90"
+    },
+    {
+     "produto": "VINHO CHALISE 750ML TIPOS",
+     "preco": "R$ 10,99"
+    }
+   ]
+  },
+  {
+   "rotulo": "SEGUNDA 30 DE NOVEMBRO",
+   "itens": [
+    {
+     "produto": "ACHOCOLATADO EM PO NESCAU 350G",
+     "preco": "R$ 7,69"
+    },
+    {
+     "produto": "BEB LACTEA ITALAC WHEY ZERO LACTOSE 250ML",
+     "preco": "R$ 5,99"
+    },
+    {
+     "produto": "BEBIDA LACTEA ITALAKINHO 200ML MORANGO",
+     "preco": "R$ 1,69"
+    },
+    {
+     "produto": "BEBIDA LACTEA ITALAKINHO 200ML VITAMINA DE FRUTAS",
+     "preco": "R$ 1,69"
+    },
+    {
+     "produto": "BEBIDA LACTEA MARAJOARA CHOCOTYNHO 150ML CHOCOLATE",
+     "preco": "R$ 0,89"
+    },
+    {
+     "produto": "BEBIDA LACTEA PIRACANJUBA WHEY ZERO LACTOSE 250MLSABORES",
+     "preco": "R$ 6,99"
+    },
+    {
+     "produto": "BISCOITO MARILAN 300G LAMINADOS",
+     "preco": "R$ 4,99"
+    },
+    {
+     "produto": "BISCOITO RECHEADO VISCONTI 73G CHOCOLATE/ MORANGO",
+     "preco": "R$ 1,49"
+    },
+    {
+     "produto": "BISCOITO TUCS 100G SABORES",
+     "preco": "R$ 1,79"
+    },
+    {
+     "produto": "CAFE MELITTA VACUO 500G TRADICIONAL/EXTRA FORTE",
+     "preco": "R$ 21,90"
+    },
+    {
+     "produto": "CAFE SOLUVEL NESCAFE SACHE 40G EXTRA FORTE/MATINAL SUAVE",
+     "preco": "R$ 6,29"
+    },
+    {
+     "produto": "CEREAL SUCRILHOS KELLOGGS LV240G PG200G ORIGINAL",
+     "preco": "R$ 7,49"
+    },
+    {
+     "produto": "IO IO MIX 41,9G CHOCOLATE/ DUAL",
+     "preco": "R$ 3,89"
+    },
+    {
+     "produto": "LEITE UHT 1L HERCULES OU SHEFA",
+     "preco": "R$ 4,39"
+    },
+    {
+     "produto": "MARGARINA QUALY 500G C/SAL",
+     "preco": "R$ 7,29"
+    },
+    {
+     "produto": "MUÇARELA PEÇA OU PEDAÇO KG",
+     "preco": "R$ 36,90"
+    },
+    {
+     "produto": "PANETONE BAUDUCCO 400G",
+     "preco": "R$ 22,90"
+    },
+    {
+     "produto": "PANETONE DI SANTO 400",
      "preco": "R$ 10,99"
     },
     {
-     "produto": "PÃO DE FORMA VISCONTI 400G INTEGRAL",
-     "preco": "R$ 5,19"
+     "produto": "PAO DE MEL PANCO 500G",
+     "preco": "R$ 8,99"
     },
     {
      "produto": "PÃO FRANCÊS KG",
      "preco": "R$ 13,90"
     },
     {
-     "produto": "SUCO BEBIDA VIGOR 200ML SABORES",
-     "preco": "R$ 2,59"
-    },
-    {
-     "produto": "TORRADA VISCONTI 120G TRADICIONAL",
-     "preco": "R$ 3,79"
-    }
-   ]
-  },
-  {
-   "rotulo": "QUARTA 18/11",
-   "itens": [
-    {
-     "produto": "ACEM BOV KG",
-     "preco": ""
-    },
-    {
-     "produto": "AMACIANTE ROUPA COALA CONC 1L FRAGRANCIAS",
-     "preco": "R$ 12,49"
-    },
-    {
-     "produto": "BISTECA SUÍNA KG",
-     "preco": ""
-    },
-    {
-     "produto": "CERA BRILHO FACIL 750ML CORES",
-     "preco": "R$ 16,29"
-    },
-    {
-     "produto": "CERVEJA CRYSTAL 350ML C/12",
-     "preco": ""
-    },
-    {
-     "produto": "DESINFETANTE PINHO BRIL 500ML FRAGRANCIAS",
-     "preco": ""
-    },
-    {
-     "produto": "DESINFETANTE TRIEX 2L FRAGRANCIAS",
-     "preco": "R$ 4,59"
-    },
-    {
-     "produto": "ESPONJA DE ACO ASSOLAN 45G C/8",
-     "preco": "R$ 1,49"
-    },
-    {
-     "produto": "ESPONJA MULTIUSO ESFREBOM LV4 PG3",
-     "preco": ""
-    },
-    {
-     "produto": "FANTA 2L LARANJA / UVA",
-     "preco": ""
-    },
-    {
-     "produto": "FRANGO INTEIRO KG",
-     "preco": ""
-    },
-    {
-     "produto": "GARRAFA TERMICA MOR 1L PRETA/ VERMELHA E AZUL",
-     "preco": "R$ 32,19"
-    },
-    {
-     "produto": "GLADE AERO 360ML 20% DESC FRAGRANCIAS",
-     "preco": "R$ 14,99"
-    },
-    {
-     "produto": "INSETICIDA AERO RAID 420ML MULTI INSETOS FRAGRANCIAS",
-     "preco": ""
-    },
-    {
-     "produto": "INSETICIDA MAT INSET MULTI 360ML GRATIS 33% FRAGRANCIAS",
-     "preco": "R$ 10,99"
-    },
-    {
-     "produto": "LAMPADA OUROLUX HALOGENA 42W 127 OU 220 WV",
-     "preco": "R$ 4,49"
-    },
-    {
-     "produto": "LAVA LOUÇAS YPÊ 500ML",
-     "preco": "R$ 1,99"
-    },
-    {
-     "produto": "LAVA ROUPAS PO OMO 700G LAVAGEM PERFEITA",
-     "preco": "R$ 8,99"
-    },
-    {
-     "produto": "LIMPA ALUMINIO TRIEX 500ML VERDE/AZUL",
-     "preco": ""
-    },
-    {
-     "produto": "LIMPADOR PERFUMADO CASA E PERFUME 500ML FRAGRANCIAS",
-     "preco": "R$ 4,99"
-    },
-    {
-     "produto": "LIMPADOR UAU PERFUMES 1L DESC 20% FRAGRANCIAS",
-     "preco": ""
-    },
-    {
-     "produto": "LINGIÇA TOSCANA FRIELLA KG",
-     "preco": ""
-    },
-    {
-     "produto": "PALETA BOVINO KG",
-     "preco": ""
-    },
-    {
-     "produto": "PONTA DE ALCATRA BOVINO KG",
-     "preco": ""
-    },
-    {
-     "produto": "REF R SCHINCARIOL 2L",
-     "preco": ""
-    },
-    {
-     "produto": "REMOVEDOR TRIEX 1LT TRADICIONAL/ FRAGRANCIAS",
-     "preco": "R$ 7,59"
-    },
-    {
-     "produto": "SABAO PEDRA YPE 800G NEUTRO C/5",
-     "preco": "R$ 10,99"
-    },
-    {
-     "produto": "SABONETE POMPOM 70G FRAGRANCIAS",
-     "preco": ""
-    },
-    {
-     "produto": "TALCO TENYS PE 100G FRAGRANCIAS",
-     "preco": "R$ 10,49"
-    }
-   ]
-  },
-  {
-   "rotulo": "QUINTA 19/11",
-   "itens": [
-    {
-     "produto": "ACÉM BOV SEM OSSO KG",
-     "preco": ""
-    },
-    {
-     "produto": "ALCATRA C/MAMINHA BOV KG",
-     "preco": ""
-    },
-    {
-     "produto": "ASINHA DE FRANGO KG",
-     "preco": ""
-    },
-    {
-     "produto": "BISTECA DO SETE BOV KG",
-     "preco": ""
-    },
-    {
-     "produto": "BUCHO BOVINO",
-     "preco": ""
-    },
-    {
-     "produto": "CERVEJA AMSTEL 350ML C/12",
-     "preco": ""
-    },
-    {
-     "produto": "CERVEJA COLONIA 350ML C/12",
-     "preco": ""
-    },
-    {
-     "produto": "CERVEJA CRYSTAL PILSEN LT 350ML CX C/12",
-     "preco": ""
-    },
-    {
-     "produto": "COSTELÃO BOV KG",
-     "preco": ""
-    },
-    {
-     "produto": "COSTELINHA SUÍNA KG",
-     "preco": ""
-    },
-    {
-     "produto": "COXA C/ SOBRECOXA DE FRANGO KG",
-     "preco": ""
-    },
-    {
-     "produto": "COXAO MOLE BOV KG",
-     "preco": ""
-    },
-    {
-     "produto": "ENERGETICO BALY 473ML CAIPIRINHA DO BRASIL",
-     "preco": ""
-    },
-    {
-     "produto": "FÍGADO BOV KG",
-     "preco": ""
-    },
-    {
-     "produto": "FRALDINHA BOV KG",
-     "preco": ""
-    },
-    {
-     "produto": "FRANGO INTEIRO KG",
-     "preco": ""
-    },
-    {
-     "produto": "LINGUIÇA CALABRESA SADIA KG",
-     "preco": ""
-    },
-    {
-     "produto": "LINGUIÇA FRIELA KG",
-     "preco": ""
-    },
-    {
-     "produto": "LINGUIÇA TOSCANA SADIA KG",
-     "preco": ""
-    },
-    {
-     "produto": "MOELA DE FRANGO",
-     "preco": ""
-    },
-    {
-     "produto": "MUSCULO BOV KG",
-     "preco": ""
-    },
-    {
-     "produto": "PALETA BOVINO KG",
-     "preco": ""
-    },
-    {
-     "produto": "PANCETA SUÍNA KG",
-     "preco": ""
-    },
-    {
-     "produto": "PATINHO BOVINO KG",
-     "preco": ""
-    },
-    {
-     "produto": "PEITO DE FRANGO C/ OSSO KG",
-     "preco": ""
-    },
-    {
-     "produto": "PERNIL SUÍNO C/OSSO KG",
-     "preco": ""
-    },
-    {
-     "produto": "PICANHA PEÇA BOV. KG",
-     "preco": ""
-    },
-    {
-     "produto": "PONTA DE ALCATRA BOV KG",
-     "preco": ""
-    },
-    {
-     "produto": "REFRIGERANTE GUARANA ANTARCTICA 1,5L TRAD E ZERO",
-     "preco": "R$ 5,99"
-    },
-    {
-     "produto": "REFRIGERANTE SUKITA 2L SABORES",
-     "preco": ""
-    },
-    {
-     "produto": "SALSICHA SEARA KG",
-     "preco": ""
-    }
-   ]
-  },
-  {
-   "rotulo": "FINAL DE SEMANA 20 a 22/11",
-   "itens": [
-    {
-     "produto": "ACÉM BOV SEM OSSO KG",
-     "preco": ""
-    },
-    {
-     "produto": "AGUA DE COCO QUADRADO 1L",
-     "preco": "R$ 7,29"
-    },
-    {
-     "produto": "ALCATRA C/MAMINHA BOV KG",
-     "preco": ""
-    },
-    {
-     "produto": "ASINHA DE FRANGO KG",
-     "preco": ""
-    },
-    {
-     "produto": "AZEITONA RIVOLI VERDE 120G FATIADA",
-     "preco": "R$ 3,29"
-    },
-    {
-     "produto": "BATATA PRINGLES 104G SABORES",
-     "preco": "R$ 10,99"
-    },
-    {
-     "produto": "BISTECA DO SETE BOV KG",
-     "preco": ""
-    },
-    {
-     "produto": "BOMBOM GAROTO 220G SORTIDOS",
-     "preco": "R$ 11,49"
-    },
-    {
-     "produto": "CERVEJA CRYSTAL PILSEN LT 350ML CX C/12",
-     "preco": ""
-    },
-    {
-     "produto": "CERVEJA HEINEKEN 350ML C/12",
-     "preco": "R$ 57,48"
-    },
-    {
-     "produto": "COCA-COLA ORIGINAL 2L",
-     "preco": "R$ 9,90"
-    },
-    {
-     "produto": "COSTELÃO BOV KG",
-     "preco": ""
-    },
-    {
-     "produto": "COSTELINHA SUÍNA KG",
-     "preco": ""
-    },
-    {
-     "produto": "COXA C/ SOBRECOXA DE FRANGO KG",
-     "preco": ""
-    },
-    {
-     "produto": "COXAO MOLE BOV KG",
-     "preco": ""
-    },
-    {
-     "produto": "ENERGETICO BALY 250ML SABORES",
+     "produto": "PRESUNTO AURORA 100G",
      "preco": "R$ 2,99"
     },
     {
-     "produto": "FAROFA PRONTA YOKI 500G TRADICIONAL",
-     "preco": "R$ 4,99"
+     "produto": "ROSQUINHA PANCO 500G COCO",
+     "preco": "R$ 7,19"
     },
     {
-     "produto": "FRALDINHA BOV KG",
-     "preco": ""
-    },
-    {
-     "produto": "FRANGO INTEIRO KG",
-     "preco": ""
-    },
-    {
-     "produto": "LINGUIÇA CALABRESA SADIA KG",
-     "preco": ""
-    },
-    {
-     "produto": "LINGUIÇA TOSCANA SADIA KG",
-     "preco": ""
-    },
-    {
-     "produto": "MASSA LASANHA PETYBON 200G",
-     "preco": ""
-    },
-    {
-     "produto": "PALETA BOVINO KG",
-     "preco": ""
-    },
-    {
-     "produto": "PALMITO DE PUPUNHA D REI 300G PICADO",
-     "preco": "R$ 9,79"
-    },
-    {
-     "produto": "PANCETA SUÍNA KG",
-     "preco": ""
-    },
-    {
-     "produto": "PEITO DE FRANGO C/ OSSO KG",
-     "preco": ""
-    },
-    {
-     "produto": "PICANHA PEÇA BOV. KG",
-     "preco": ""
-    },
-    {
-     "produto": "PONTA DE ALCATRA BOV KG",
-     "preco": ""
-    },
-    {
-     "produto": "REF KUAT 2L",
+     "produto": "TAPIOCA PRONTA DA TERRINHA 500G",
      "preco": "R$ 5,49"
+    }
+   ]
+  },
+  {
+   "rotulo": "QUARTA 22 DEZEMBRO",
+   "itens": [
+    {
+     "produto": "AMACIANTE ROUPA YPE 2L FRAGRANCIAS",
+     "preco": "R$ 7,99"
     },
     {
-     "produto": "REF TUBAINA R SCHINCARIOL 2L",
-     "preco": "R$ 5,59"
+     "produto": "AROMATIZANTE COALA 120ML FRAGRANCIAS",
+     "preco": "R$ 11,59"
     },
     {
-     "produto": "SIDRA CELEBRATE 660ML",
+     "produto": "CREME DENTAL COLGATE TOTAL 90G ORIGINAL MINT",
      "preco": "R$ 9,90"
     },
     {
-     "produto": "SUCO INTEGRAL AURORA UVA TP 1,5L TINTO E BRANCO",
+     "produto": "DESINFETANTE SUPREMA 2L FLORES DO CAMPO",
+     "preco": "R$ 5,29"
+    },
+    {
+     "produto": "DESINFETANTE YPE BAK 500ML FRAGRANCIAS",
+     "preco": "R$ 2,89"
+    },
+    {
+     "produto": "DETERGENTE LIQ MINUANO 500ML FRAGRANCIAS",
+     "preco": "R$ 1,89"
+    },
+    {
+     "produto": "HASTES FLEXIVEIS TOPZ C/75",
+     "preco": "R$ 2,20"
+    },
+    {
+     "produto": "INSETICIDA AERO RAID 420ML FRAGRANCIAS",
+     "preco": "R$ 17,99"
+    },
+    {
+     "produto": "LAVA ROUPAS LIQ TIXAN YPE 900ML MACIEZ/PRIMAVERA",
+     "preco": "R$ 9,90"
+    },
+    {
+     "produto": "LAVA ROUPAS PO OMO 800G TODO CICLO",
+     "preco": "R$ 9,90"
+    },
+    {
+     "produto": "LAVA ROUPAS PO TIXAN YPE CX 2,2 KG PRIMAVERA EMB ECO",
+     "preco": "R$ 16,79"
+    },
+    {
+     "produto": "LIMPADOR MULTIUSO SUPREMA 500ML FRAGRANCIAS",
+     "preco": "R$ 2,79"
+    },
+    {
+     "produto": "LIMPADOR MULTIUSO UAU 500ML FRAGRANCIAS",
+     "preco": "R$ 3,99"
+    },
+    {
+     "produto": "PAPEL HIGIENICO NEVE FOLHA DUPLA LV12 PG11 30M",
+     "preco": "R$ 19,90"
+    },
+    {
+     "produto": "REMOVEDOR SUPREMA REMOVE MAIS 1L FRAGRANCIAS",
+     "preco": "R$ 8,99"
+    },
+    {
+     "produto": "SABAO PEDRA YPE PERF 800G C/5 PERFUMADO",
+     "preco": "R$ 11,59"
+    },
+    {
+     "produto": "VASSOURA CONDOR SINTETICA SEM CABO",
+     "preco": "R$ 4,99"
+    }
+   ]
+  },
+  {
+   "rotulo": "QUINTA 3 DE DEZEMBRO",
+   "itens": [
+    {
+     "produto": "ACÉM SEM OSSO BOV KG",
+     "preco": "R$ 39,25"
+    },
+    {
+     "produto": "ALCATRA C/ MAMINHA BOV KG",
+     "preco": "R$ 57,99"
+    },
+    {
+     "produto": "ASA DE FRANGO",
+     "preco": "R$ 14,99"
+    },
+    {
+     "produto": "AUROGGETS AURORA KG",
+     "preco": "R$ 22,90"
+    },
+    {
+     "produto": "BISTECA DO SETE BOV KG",
+     "preco": "R$ 34,10"
+    },
+    {
+     "produto": "BISTECA SUÍNA KG",
+     "preco": "R$ 15,29"
+    },
+    {
+     "produto": "CERVEJA BRAHMA CHOPP LT 350ML C/12",
+     "preco": ""
+    },
+    {
+     "produto": "CERVEJA CRYSTAL PILSEN LT 350ML C/12",
+     "preco": "R$ 26,28"
+    },
+    {
+     "produto": "CERVEJA SKOL 350ML PECK C/12",
+     "preco": ""
+    },
+    {
+     "produto": "COSTELAO BOVINO KG",
+     "preco": "R$ 29,30"
+    },
+    {
+     "produto": "COSTELINHA SUÍNA KG",
+     "preco": "R$ 22,40"
+    },
+    {
+     "produto": "COXA C/ SOBRECOXA DE FRANGO KG",
+     "preco": "R$ 8,99"
+    },
+    {
+     "produto": "COXÃO MOLE BOV KG",
+     "preco": "R$ 51,90"
+    },
+    {
+     "produto": "FILÉ DE FRANGO KG EXCETO STROGONOFF",
+     "preco": "R$ 18,90"
+    },
+    {
+     "produto": "FILÉ DE MERLUZA KG",
+     "preco": "R$ 37,90"
+    },
+    {
+     "produto": "FRANGO INTEIRO KG",
+     "preco": "R$ 8,49"
+    },
+    {
+     "produto": "MÚSCULO BOV KG",
+     "preco": "R$ 39,25"
+    },
+    {
+     "produto": "PALETA BOV KG",
+     "preco": "R$ 43,99"
+    },
+    {
+     "produto": "PALETA SUINA C/OSSO",
+     "preco": "R$ 13,39"
+    },
+    {
+     "produto": "PANCETA SUINA KG",
+     "preco": "R$ 17,95"
+    },
+    {
+     "produto": "PATINHO BOVINO KG",
+     "preco": "R$ 49,99"
+    },
+    {
+     "produto": "PEITO DE FRANGO C/OSSO",
+     "preco": "R$ 12,49"
+    },
+    {
+     "produto": "PERNIL SUÍNO C/OSSO KG",
+     "preco": "R$ 13,39"
+    },
+    {
+     "produto": "PICANHA BOV",
+     "preco": "R$ 66,90"
+    },
+    {
+     "produto": "PONTA DE ALCATRA BOV KG",
+     "preco": "R$ 48,90"
+    },
+    {
+     "produto": "REFRIGERANTE COCA COLA 2L ORIGINAL",
+     "preco": "R$ 9,90"
+    },
+    {
+     "produto": "REFRIGERANTE R SCHINCARIOL 2L SABORES",
+     "preco": "R$ 5,49"
+    },
+    {
+     "produto": "SUCO TAMPICO 2L FRUTAS CITRICAS",
+     "preco": "R$ 7,29"
+    }
+   ]
+  },
+  {
+   "rotulo": "FINAL DE SEMANA 4 A 6 DEZEMBRO",
+   "itens": [
+    {
+     "produto": "ACÉM SEM OSSO BOV KG",
+     "preco": "R$ 38,99"
+    },
+    {
+     "produto": "AGUA DE COCO PURO COCO 1L MAGUARY",
+     "preco": "R$ 7,79"
+    },
+    {
+     "produto": "ALCATRA C/ MAMINHA BOV KG",
+     "preco": "R$ 57,90"
+    },
+    {
+     "produto": "ASINHA DE FRANGO KG",
+     "preco": "R$ 14,90"
+    },
+    {
+     "produto": "AZEITE GALO EXTRA VIRGEM 500ML",
+     "preco": "R$ 25,99"
+    },
+    {
+     "produto": "BATATA CONGELADA 2KG MAIS BATATA",
+     "preco": "R$ 23,90"
+    },
+    {
+     "produto": "BATATA PRINGLES 104G SABORES",
+     "preco": "R$ 9,90"
+    },
+    {
+     "produto": "BEBIDA APEROL 750ML",
+     "preco": "R$ 44,90"
+    },
+    {
+     "produto": "BISTECA SUÍNA KG",
+     "preco": "R$ 14,90"
+    },
+    {
+     "produto": "BOMBONS NESTLÉ ESPECIALIDADES 251G",
+     "preco": "R$ 10,99"
+    },
+    {
+     "produto": "CERVEJA HEINEKEN 350ML LATA CX C/12",
+     "preco": "R$ 56,28"
+    },
+    {
+     "produto": "CERVEJA HEINEKEN LN 330 ML C/6",
+     "preco": "R$ 35,94"
+    },
+    {
+     "produto": "CERVEJA ITAIPAVA 350ML C/12",
+     "preco": "R$ 30,00"
+    },
+    {
+     "produto": "CHAMPAGNE ESPUMA DE PRATA 660ML BRANCO",
      "preco": "R$ 15,99"
     },
     {
-     "produto": "SUCO TAMPICO 2L",
-     "preco": "R$ 7,29"
+     "produto": "COSTELÃO BOV KG",
+     "preco": "R$ 28,99"
     },
     {
-     "produto": "VINHO CHALISE 750ML TIPOS",
-     "preco": "R$ 11,29"
+     "produto": "COXÃO MOLE BOV KG",
+     "preco": "R$ 50,90"
     },
     {
-     "produto": "VINHO TINTO PERGOLA SELECAO 1L SECO/SUAVE",
-     "preco": ""
+     "produto": "ENERGEICO LONG ONE 2L",
+     "preco": "R$ 4,99"
+    },
+    {
+     "produto": "FAROFA YOKI TRADICIONAL 400G",
+     "preco": "R$ 5,29"
+    },
+    {
+     "produto": "FRALDINHA BOV KG",
+     "preco": "R$ 49,90"
+    },
+    {
+     "produto": "LACTA BIS 100.8G ORIGINAL/BRANCO",
+     "preco": "R$ 6,29"
+    },
+    {
+     "produto": "LEITE CONDENSADO PIRACANJUBA 395G",
+     "preco": "R$ 5,99"
+    },
+    {
+     "produto": "LINGUIÇA TOSCANA AURORA KG",
+     "preco": "R$ 18,50"
+    },
+    {
+     "produto": "MAIONESE HELLMANNS 500G ORIGINAL",
+     "preco": "R$ 8,69"
+    },
+    {
+     "produto": "PALETA BOV KG",
+     "preco": "R$ 44,30"
+    },
+    {
+     "produto": "PANCETA SUÍNA KG",
+     "preco": "R$ 17,90"
+    },
+    {
+     "produto": "PATINHO BOVINO KG",
+     "preco": "R$ 49,90"
+    },
+    {
+     "produto": "PERNIL SUÍNO C/OSSO KG",
+     "preco": "R$ 16,90"
+    },
+    {
+     "produto": "PICANHA BOV",
+     "preco": "R$ 66,90"
+    },
+    {
+     "produto": "PONTA DE ALCATRA BOV KG",
+     "preco": "R$ 48,90"
+    },
+    {
+     "produto": "REFRIGERANTE COCA COLA ORIGINAL 2L",
+     "preco": "R$ 9,90"
+    },
+    {
+     "produto": "REFRIGERANTE SUKITA SABORES 2L",
+     "preco": "R$ 5,59"
+    },
+    {
+     "produto": "REFRIGERANTE XERETA 2L",
+     "preco": "R$ 4,59"
+    },
+    {
+     "produto": "SUCO DAFRUTA CONCENTRADO 500ML MARACUJA",
+     "preco": "R$ 6,79"
+    },
+    {
+     "produto": "SUCO FRUTARKS 1500ML",
+     "preco": "R$ 6,29"
+    },
+    {
+     "produto": "SUCO INTEGRAL AURORA UVA TP 1,5L TINTO",
+     "preco": "R$ 15,49"
+    },
+    {
+     "produto": "WHISKY WHITE HORSE 1L",
+     "preco": "R$ 59,90"
+    },
+    {
+     "produto": "WHISQUE WHITE HORSE 1L",
+     "preco": "R$ 51,90"
     }
    ]
   }
